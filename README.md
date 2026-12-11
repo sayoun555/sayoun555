@@ -17,7 +17,7 @@ Java · Spring **백엔드 개발자**이며, 현재는 **데브옵스** 업무�
 > 기능을 동작시키는 데서 멈추지 않고, **왜 그렇게 동작하는지** 한 겹 더 들어가 안정적인 서버와 데이터 설계를 고민합니다.
 
 - 🔭 **Java · Spring Boot**로 API 서버를 만들고, PostgreSQL · Redis로 데이터를 다룹니다
-- ⚙️ 현재 **데브옵스** 업무를 하고 있습니다
+- ⚙️ 현재 **Azure · Kubernetes · Docker · Nginx**로 데브옵스 업무를 하고 있습니다
 - 💡 기획부터 구현 · 배포까지 직접 맡아 끝까지 완성합니다
 
 ## Tech Stack
@@ -36,7 +36,7 @@ Java · Spring **백엔드 개발자**이며, 현재는 **데브옵스** 업무�
 
 **DevOps**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 <!-- metrics 준비되면 주석 해제
 ## View Detailed Stats
